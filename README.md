@@ -27,11 +27,17 @@ a: 25894
 ============= END ===============
 ```
 
+## Built with
+
+- Python 3, standard library only (no installs needed)
+
 ## Run it
 
 Requires Python 3.
 
 ```bash
+git clone https://github.com/jwahbeh/bookbot.git
+cd bookbot
 python3 main.py books/frankenstein.txt
 ```
 
